@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Interactive Experience Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <p class="logo">Accessible Interactive Experience Demo</p>
+      <div class="nav-links">
+        <a href="#experience">Experience</a>
+        <a href="#accessibility">Accessibility</a>
+        <a href="#ai">AI Use</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <p class="eyebrow">Portfolio project</p>
+        <h1 id="hero-title">An accessibility-first interactive digital experience.</h1>
+        <p>
+          This demo explores how an interactive scene can be clear, responsive,
+          keyboard-friendly, and useful for people with different visual and
+          navigation needs.
+        </p>
+        <a class="primary-action" href="#experience">Explore the scene</a>
+      </div>
+      <div class="hero-panel card" aria-label="Project goals">
+        <div class="stat-card">
+          <strong>4</strong>
+          <span>interactive hotspots</span>
+        </div>
+        <div class="stat-card">
+          <strong>2</strong>
+          <span>display modes</span>
+        </div>
+        <div class="stat-card">
+          <strong>100%</strong>
+          <span>keyboard reachable</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="controls-section card" aria-labelledby="preferences-title" aria-describedby="preferences-description">
+      <div>
+        <p class="eyebrow">Display preferences</p>
+        <h2 id="preferences-title">Choose a comfortable reading mode.</h2>
+        <p id="preferences-description">
+          These buttons change the display without removing any content.
+        </p>
+      </div>
+      <div class="preference-controls" aria-label="Accessibility display controls">
+        <button class="toggle-button" id="contrastToggle" type="button" aria-pressed="false" aria-controls="main-content">
+          High contrast
+        </button>
+        <button class="toggle-button" id="textToggle" type="button" aria-pressed="false" aria-controls="main-content">
+          Large text
+        </button>
+      </div>
+    </section>
+
+    <section class="experience" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading">
+        <p class="eyebrow">Interactive experience</p>
+        <h2 id="experience-title">Inclusive Wayfinding Studio</h2>
+        <p>
+          Select each labelled hotspot to learn how the scene supports inclusive
+          navigation. The buttons include numbers and labels so meaning is not
+          communicated by colour alone.
+        </p>
+      </div>
+
+      <div class="scene-wrap card">
+        <div class="scene" role="img" aria-label="Illustrated hybrid exhibition space with four labelled accessibility hotspots">
+          <div class="scene-grid" aria-hidden="true"></div>
+          <div class="wall-screen main-screen" aria-hidden="true">
+            <span>LIVE CAPTIONS</span>
+          </div>
+          <div class="wall-screen side-screen" aria-hidden="true">
+            <span>REMOTE Q&amp;A</span>
+          </div>
+          <div class="stage" aria-hidden="true">
+            <div class="presenter"></div>
+            <div class="lectern"></div>
+          </div>
+          <div class="floor-path" aria-hidden="true"></div>
+          <div class="exhibit-booth" aria-hidden="true">
+            <div class="booth-panel"></div>
+            <div class="booth-table"></div>
+          </div>
+          <div class="caption-kiosk" aria-hidden="true">
+            <span>INFO</span>
+          </div>
+          <div class="audience-zone" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <button class="hotspot hotspot-one" type="button" aria-label="Open information card for hotspot 1: Arrival" data-title="1. Clear Arrival Point" data-description="The experience starts with a clear title, project summary, and direct route into the interactive scene so visitors understand the purpose quickly.">
+            <span class="hotspot-number" aria-hidden="true">1</span>
+            <span class="hotspot-label" aria-hidden="true">Arrival</span>
+          </button>
+          <button class="hotspot hotspot-two" type="button" aria-label="Open information card for hotspot 2: Keyboard" data-title="2. Keyboard Navigation" data-description="Every control is a real button or link, so visitors can move through the project with Tab, Enter, Space, and Escape.">
+            <span class="hotspot-number" aria-hidden="true">2</span>
+            <span class="hotspot-label" aria-hidden="true">Keyboard</span>
+          </button>
+          <button class="hotspot hotspot-three" type="button" aria-label="Open information card for hotspot 3: Readable" data-title="3. Readable Event Content" data-description="Cards, short paragraphs, and large text mode make captions, schedules, and exhibit information easier to read on different screen sizes.">
+            <span class="hotspot-number" aria-hidden="true">3</span>
+            <span class="hotspot-label" aria-hidden="true">Readable</span>
+          </button>
+          <button class="hotspot hotspot-four" type="button" aria-label="Open information card for hotspot 4: Contrast" data-title="4. Flexible Contrast" data-description="High contrast mode gives stronger separation between text, cards, controls, and the exhibition scene for visitors who need clearer visual boundaries.">
+            <span class="hotspot-number" aria-hidden="true">4</span>
+            <span class="hotspot-label" aria-hidden="true">Contrast</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-grid" id="accessibility" aria-labelledby="accessibility-title">
+      <div class="info-block card">
+        <p class="eyebrow">Accessibility features</p>
+        <h2 id="accessibility-title">Designed for more than one way to browse.</h2>
+        <ul>
+          <li>High contrast and large text modes update the whole page.</li>
+          <li>Hotspots are real buttons with clear labels and keyboard support.</li>
+          <li>Focus outlines are visible and consistent across controls.</li>
+          <li>Labels and numbers support meaning without relying only on colour.</li>
+          <li>The visual scene includes an aria-label describing its purpose.</li>
+        </ul>
+      </div>
+
+      <div class="info-block card" id="ai" aria-labelledby="ai-title">
+        <p class="eyebrow">AI-assisted development</p>
+        <h2 id="ai-title">How AI could support the build.</h2>
+        <p>
+          AI-assisted development could help generate early layout options,
+          draft accessible copy, suggest aria-labels, and create test checklists.
+          A human designer or developer would still review the experience,
+          test it with keyboard navigation, and make sure the final design
+          supports real user needs.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="modal" hidden>
+    <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDescription">
+      <button class="close-button" id="closeModal" type="button" aria-label="Close information card">&times;</button>
+      <h2 id="modalTitle">Hotspot title</h2>
+      <p id="modalDescription">Hotspot description</p>
+    </section>
+  </div>
+
+  <footer class="site-footer">
+    <p>Accessible Interactive Experience Demo - built with HTML, CSS, and JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
